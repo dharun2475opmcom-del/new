@@ -1,0 +1,9 @@
+Printer Troubleshooting
+1. Check printer power, display, paper, toner and error indicators.
+2. Confirm the computer and printer are on the approved office network.
+3. Check the print queue and cancel only the affected stuck job.
+4. Verify the correct printer is selected in the application.
+5. Restart the print application; restart the printer only if permitted.
+6. Print a test page if available.
+7. Record the printer asset label and exact error before contacting IT.
+Do not open printer panels beyond normal user access or attempt hardware repairs.

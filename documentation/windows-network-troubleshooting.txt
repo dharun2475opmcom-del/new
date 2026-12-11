@@ -1,0 +1,10 @@
+Windows Network Troubleshooting Guide
+1. Confirm Wi-Fi or Ethernet is enabled and airplane mode is off.
+2. Check whether other devices can access the same network.
+3. Disconnect and reconnect to the approved network.
+4. Restart the computer if permitted by company policy.
+5. In Command Prompt, run ipconfig /all to inspect the network adapter configuration.
+6. If the device has an invalid address, renew it with ipconfig /release followed by ipconfig /renew, if permitted.
+7. Flush local DNS cache with ipconfig /flushdns.
+8. If only internal resources fail, check VPN connection and contact IT.
+Escalate recurring outages or suspected network security incidents to the network team. Do not change corporate router or firewall settings without authorization.

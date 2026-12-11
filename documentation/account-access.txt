@@ -1,0 +1,7 @@
+Password and Account Access Troubleshooting
+- Confirm the username and organization sign-in page are correct.
+- Check keyboard layout and Caps Lock before retrying.
+- Use the organization's official password-reset portal.
+- Do not ask users to disclose passwords or MFA codes.
+- If the account is locked, contact the identity/access team for verification and unlock.
+- Unexpected MFA prompts, unfamiliar sign-in alerts or suspected compromise must be escalated to security immediately.

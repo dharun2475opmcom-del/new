@@ -1,0 +1,8 @@
+Email Access Troubleshooting
+- Verify network connectivity and the organization's email service status.
+- Confirm the correct work account is being used.
+- Check for service messages or maintenance notices.
+- If prompted repeatedly for credentials, do not share passwords with support staff.
+- Use the approved password-reset process; never send passwords over email or chat.
+- For mailbox sync issues, record the client, device and error message.
+- Escalate suspected account compromise or unexpected MFA prompts to the security team.

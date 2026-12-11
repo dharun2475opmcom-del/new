@@ -1,0 +1,8 @@
+Windows Performance Troubleshooting
+- Restart the computer if work is saved and company policy permits.
+- Check Task Manager for unusually high CPU, memory or disk use.
+- Close unneeded applications and browser tabs.
+- Ensure adequate disk space; do not delete company data or managed software.
+- Install operating-system updates only through the organization's approved update process.
+- Run endpoint protection scans according to IT policy.
+- Escalate repeated freezes, overheating, unusual pop-ups or suspected malware immediately.

@@ -1,0 +1,8 @@
+Wi-Fi Connectivity Troubleshooting
+- Verify the correct company SSID is selected; avoid unknown public networks.
+- Confirm the device is within coverage and Wi-Fi is enabled.
+- Forget and rejoin the company network only if you know the approved credentials and policy permits it.
+- Check date and time settings if enterprise authentication fails.
+- Restart the Wi-Fi adapter or device where appropriate.
+- Record the error message and device name before escalating.
+- If multiple employees are affected, report a possible access point or network outage.
