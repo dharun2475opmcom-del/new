@@ -59,6 +59,16 @@ describe('account authentication', () => {
         expect(invalid.status).toBe(400);
     });
 
+    it('does not expose public administrator registration', async () => {
+        const response = await request(app).post('/api/auth/signup-admin').send({
+            name: 'Admin Example',
+            email: 'admin@example.com',
+            password: 'a-secure-password'
+        });
+
+        expect(response.status).toBe(401);
+    });
+
     it('signs in and returns the active account from the session', async () => {
         await signup();
         const login = await request(app).post('/api/auth/login').send({

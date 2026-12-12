@@ -77,23 +77,18 @@ async function signup(req, res, next) {
         const email = typeof body.email === 'string' ? body.email.trim().toLowerCase() : '';
         const password = typeof body.password === 'string' ? body.password : '';
 
-        if (name.length < 2 || name.length > 100) {
+        if (name.length < 2 || name.length > 100)
             return res.status(400).json({ success: false, message: 'Name must be between 2 and 100 characters.' });
-        }
-        if (!validEmail(email)) {
+        if (!validEmail(email))
             return res.status(400).json({ success: false, message: 'Enter a valid email address.' });
-        }
-        if (password.length < 8 || password.length > 128) {
+        if (password.length < 8 || password.length > 128)
             return res.status(400).json({ success: false, message: 'Password must be between 8 and 128 characters.' });
-        }
-        if (await User.exists({ email })) {
+        if (await User.exists({ email }))
             return res.status(409).json({ success: false, message: 'An account with this email already exists.' });
-        }
 
         const session = newSession(signupSessionDuration);
         const user = new User({
-            name,
-            email,
+            name, email,
             passwordHash: await hashPassword(password),
             role: 'Employee',
             sessions: [{ tokenHash: session.tokenHash, expiresAt: session.expiresAt }]
@@ -102,9 +97,8 @@ async function signup(req, res, next) {
         setSessionCookie(res, session.token, signupSessionDuration);
         return res.status(201).json({ success: true, data: { user: publicUser(user) } });
     } catch (error) {
-        if (error.code === 11000) {
+        if (error.code === 11000)
             return res.status(409).json({ success: false, message: 'An account with this email already exists.' });
-        }
         return next(error);
     }
 }
